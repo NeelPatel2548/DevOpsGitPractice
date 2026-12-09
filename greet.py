@@ -1,4 +1,5 @@
-def greet():
-    print("Working Greet")
+def greet(name):
+    return f"Hello, {name}"
 
-greet()
+for person in ["Asha", "Ravi", "Meera"]:
+    print(greet(person))
