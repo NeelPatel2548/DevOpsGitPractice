@@ -1,0 +1,35 @@
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+env/
+.env/
+vendor/
+
+# Build Outputs & Distributions
+dist/
+build/
+out/
+target/
+bin/
+obj/
+.next/
+.nuxt/
+coverage/
+
+# Caches, Logs & Temp Folders
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.parcel-cache/
+.gradle/
+logs/
+tmp/
+temp/
+
+# IDEs & Editors
+.vscode/
+.idea/
+.vs/
